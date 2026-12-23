@@ -22,6 +22,7 @@ npm run preview
 ## Personalise before publishing
 
 Edit `src/data/portfolio.ts`:
+
 - Confirm the public introduction, projects, skills and internship availability.
 - Add your professional email address to `profile.email`, if you want it published.
 - Place your final PDF CV in `public/` and set `profile.cvUrl` (e.g. `/cv.pdf`).
