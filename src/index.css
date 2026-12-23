@@ -569,9 +569,16 @@ dd {
     width: min(100% - 56px, 1120px);
   }
   .hero {
-    grid-template-columns: 1fr 210px;
+    grid-template-columns: minmax(0, 1fr) 210px;
     gap: 35px;
     padding: 70px 0;
+  }
+  .featured-project {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .project-grid,
+  .about-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .feature-copy {
     padding: 24px;
@@ -579,11 +586,41 @@ dd {
   .architecture {
     padding: 20px;
   }
+  .architecture-flow {
+    width: min(100%, 480px);
+    align-self: center;
+  }
   .about-grid {
     gap: 35px;
   }
 }
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+    padding: 55px 0 44px;
+  }
+  .hero-aside {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 20px 0 0;
+  }
+  .aside-top {
+    margin-bottom: 14px;
+  }
+  .hero-aside dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .hero-aside dl > div {
+    margin: 0;
+  }
+}
 @media (max-width: 650px) {
+  html {
+    scroll-padding-top: 80px;
+  }
   .shell {
     width: calc(100% - 36px);
   }
@@ -595,32 +632,31 @@ dd {
     display: none;
   }
   nav {
-    gap: 16px;
-    font-size: 13px;
+    gap: 12px;
+    font-size: 14px;
   }
-  .hero {
-    grid-template-columns: 1fr;
-    gap: 34px;
-    padding: 55px 0 44px;
+  nav a,
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+  }
+  nav a {
+    justify-content: center;
   }
   h1 {
-    font-size: clamp(57px, 15vw, 84px);
+    font-size: clamp(44px, 15vw, 84px);
   }
-  .hero-aside {
-    border-left: 0;
-    border-top: 1px solid var(--line);
-    padding: 20px 0 0;
+  .hero-copy,
+  .hero-aside,
+  .feature-copy,
+  .project-card,
+  .case-study {
+    min-width: 0;
   }
-  .aside-top {
-    margin-bottom: 14px;
-  }
-  dl {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-  }
-  dl > div {
-    margin: 0;
+  .hero .actions {
+    gap: 10px;
   }
   .section {
     padding: 38px 0 44px;
@@ -635,7 +671,7 @@ dd {
   .project-grid,
   .about-grid,
   .contact-section {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .feature-copy,
   .project-card,
@@ -647,10 +683,23 @@ dd {
   }
   .architecture-header {
     margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 4px 12px;
   }
   .case-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 17px;
+  }
+  .feature-copy .actions {
+    gap: 8px 22px;
+  }
+  .feature-copy .text-link,
+  .project-repository,
+  .more-link,
+  .footer-inner a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
   .about-grid {
     gap: 28px;
@@ -661,10 +710,31 @@ dd {
     gap: 20px;
   }
   .contact-actions {
-    align-items: flex-start;
+    align-items: stretch;
   }
   .footer-inner {
     min-height: 64px;
+  }
+}
+@media (max-width: 380px) {
+  .header-inner {
+    gap: 8px;
+  }
+  nav {
+    gap: 6px;
+  }
+  .hero .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-aside dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .architecture {
+    padding-inline: 12px;
+  }
+  .contact-section {
+    padding: 20px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
