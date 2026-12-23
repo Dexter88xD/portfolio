@@ -82,6 +82,17 @@ function App() {
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
                 <TagList items={project.stack}/>
+                {project.repository && (
+                  <a
+                    className="text-link project-repository"
+                    href={project.repository}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`View ${project.title} repository`}
+                  >
+                    View repository
+                  </a>
+                )}
               </article>
             ))}
           </div>

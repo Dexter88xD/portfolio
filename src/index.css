@@ -108,6 +108,7 @@ dd { margin: 0; font-size: 15px; font-weight: 610; line-height: 1.45; }
 .project-card h3 { font-size: 23px; font-weight: 650; line-height: 1.2; letter-spacing: -.03em; margin-bottom: 9px; }
 .project-card > p:not(.project-category) { color: var(--muted); margin-bottom: 16px; }
 .project-card .tag-list { margin-top: auto; }
+.project-repository { align-self: flex-start; margin-top: 16px; }
 .more-link { display: inline-block; margin-top: 22px; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 68px; }
 .about-grid h3 { font-size: 23px; font-weight: 650; letter-spacing: -.03em; line-height: 1.35; margin-bottom: 14px; }
