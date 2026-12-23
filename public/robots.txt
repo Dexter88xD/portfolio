@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soulaiman-hamdan.vercel.app/sitemap.xml
