@@ -1,6 +1,6 @@
 export const profile = {
   name: "Soulaiman Hamdan",
-  location: "Rabat, Morocco",
+  location: "Tangier, Morocco",
   headline: "Software engineer in training, focused on data engineering.",
   github: "https://github.com/Dexter88xD",
   linkedin: "https://www.linkedin.com/in/soulaiman-hamdan-471643175/",
